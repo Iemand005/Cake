@@ -20,7 +20,7 @@ fenix_configure_game_target(Cake
 )
 
 fenix_copy_resources_post_build(Cake)
-fenix_compile_shaders(Cake DEFINES -DFE_VULKAN TARGET_NAME SPIRV_ShadersCake)
+# fenix_compile_shaders(Cake DEFINES -DFE_VULKAN TARGET_NAME SPIRV_ShadersCake)
 
 if(MSVC)
   set(USE_STATIC_MSVC_RUNTIME_LIBRARY OFF CACHE BOOL "Use Static MSVC++" FORCE)
